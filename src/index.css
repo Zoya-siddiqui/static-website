@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+
+
+body{
+      font-family: "Montserrat", sans-serif;
+}
+
+.myfont{
+      font-family: "Marcellus SC", serif;
+}
